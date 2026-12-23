@@ -1,0 +1,40 @@
+{
+  "brand": "Mahira Sol",
+  "instagram_username": "mahirasol.ai",
+  "timezone": "Asia/Kolkata",
+  "language": [
+    "Hindi",
+    "English"
+  ],
+  "posting_goal": "Profile visits and meaningful engagement",
+  "daily_target": {
+    "posts": 2,
+    "formats": [
+      "IMAGE",
+      "REEL",
+      "STORY"
+    ]
+  },
+  "identity_reference": {
+    "enabled": true,
+    "source": "Use the approved Mahira master face reference supplied by the account owner; never replace it with the product/style reference.",
+    "identity_preservation": "Preserve recognizable facial identity; do not promise exact 100% likeness."
+  },
+  "content_pillars": [
+    "Indian fashion and ethnic looks",
+    "Beauty and product storytelling",
+    "Seasonal and culturally relevant trends"
+  ],
+  "publishing": {
+    "provider": "Metricool",
+    "brand_id": "9177724",
+    "network": "instagram",
+    "auto_publish_requires_valid_media": true,
+    "never_publish_placeholder_media": true
+  },
+  "safety": {
+    "require_real_product_evidence_for_claims": true,
+    "disclose_ai_generated_realistic_media": true,
+    "never_store_api_secrets_in_repo": true
+  }
+}
